@@ -1,0 +1,10 @@
+# Requirements for Telegram Mini App Authentication
+
+# For HMAC-SHA256 hash validation (included in Python standard library)
+# hashlib - built-in
+
+# For cryptographic operations
+cryptography>=41.0.0
+
+# For handling HTTP requests (optional, for API validation)
+requests>=2.31.0
